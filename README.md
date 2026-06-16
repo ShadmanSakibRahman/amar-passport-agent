@@ -2,6 +2,8 @@
 
 A small CrewAI project. Four agents work together like a tiny virtual consular office: you give them an applicant's profile (age, profession, page count, delivery speed, etc.) and they produce a Passport Readiness Report in both English and Bangla.
 
+**Demo video:** https://drive.google.com/file/d/1fQxH2a6nzUuNm_e7qjG-XshaUPYpfqZH/view?usp=sharing
+
 ## What it does
 
 You describe an applicant in plain Python (or in plain English in the notebook). The crew figures out the rest.
