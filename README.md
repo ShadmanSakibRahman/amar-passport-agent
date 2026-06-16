@@ -1,8 +1,14 @@
 # Amar Passport - a multi-agent assistant for Bangladesh e-passports
 
-A small CrewAI project. Four agents work together like a tiny virtual consular office: you give them an applicant's profile (age, profession, page count, delivery speed, etc.) and they produce a Passport Readiness Report in both English and Bangla.
+## Watch the demo video
 
-**Demo video:** https://drive.google.com/file/d/1fQxH2a6nzUuNm_e7qjG-XshaUPYpfqZH/view?usp=sharing
+[Click here to watch the agents in action (Google Drive)](https://drive.google.com/file/d/1fQxH2a6nzUuNm_e7qjG-XshaUPYpfqZH/view?usp=sharing)
+
+The video walks through the four agents running through one of the test scenarios in the terminal and producing the final bilingual passport readiness report.
+
+---
+
+A small CrewAI project. Four agents work together like a tiny virtual consular office: you give them an applicant's profile (age, profession, page count, delivery speed, etc.) and they produce a Passport Readiness Report in both English and Bangla.
 
 ## What it does
 
